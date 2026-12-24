@@ -1,31 +1,20 @@
-// Special password
+
 const SECRET_PASSWORD = "love";
 
-// Get login elements
 const loginForm = document.getElementById("loginForm");
 const passwordInput = document.getElementById("password");
 const message = document.getElementById("message");
 
-// Handle login
 loginForm.addEventListener("submit", function (event) {
     event.preventDefault();
 
-    const enteredPassword = passwordInput.value.trim();
+    const enteredPassword = passwordInput.value.trim().toLowerCase();
 
     if (enteredPassword === SECRET_PASSWORD) {
-
-        // Remember that the surprise has been unlocked
         sessionStorage.setItem("birthdayUnlocked", "true");
-
-        // Redirect to birthday page
-        window.location.href = "birthday.html";
-
+        window.location.href = "./birthday.html";
     } else {
-
-        // Show error message
-        message.textContent = "Oops! That's not the right date. Try again ❤️";
-
-        // Clear password field
+        message.textContent = "Wrong password! Try again ❤️";
         passwordInput.value = "";
         passwordInput.focus();
     }

@@ -4,15 +4,151 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>A Little Surprise ❤️</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="css/style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 25px;
+            background: radial-gradient(circle at top, #542b3b, #160d12 65%);
+            color: #f8e9e9;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .login-container {
+            width: 100%;
+            max-width: 510px;
+            padding: 55px 38px;
+            text-align: center;
+            border: 1px solid rgba(255, 220, 225, 0.2);
+            background: rgba(255, 255, 255, 0.04);
+            box-shadow: 0 25px 80px rgba(0, 0, 0, 0.35);
+        }
+
+        .heart {
+            font-size: 48px;
+            color: #e9a7b5;
+            margin-bottom: 18px;
+        }
+
+        .eyebrow {
+            font-size: 10px;
+            letter-spacing: 4px;
+            color: #d8a8b4;
+            margin-bottom: 22px;
+        }
+
+        h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(42px, 8vw, 58px);
+            line-height: 1.05;
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        h1 em {
+            color: #e8a9b7;
+            font-weight: 400;
+        }
+
+        .intro {
+            max-width: 340px;
+            margin: 0 auto;
+            color: #cbbbc0;
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        .divider {
+            margin: 30px 0;
+            color: #d99eac;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        label {
+            color: #e8cbd2;
+            font-size: 12px;
+        }
+
+        input {
+            width: 100%;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(232, 169, 183, 0.35);
+            color: white;
+            outline: none;
+            text-align: center;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        input:focus {
+            border-color: #e8a9b7;
+        }
+
+        input::placeholder {
+            color: #a9979e;
+        }
+
+        button {
+            padding: 15px;
+            background: #d99eac;
+            border: none;
+            color: #24141a;
+            font-family: 'Poppins', sans-serif;
+            font-size: 12px;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #f0c3cc;
+            transform: translateY(-2px);
+        }
+
+        .message {
+            min-height: 18px;
+            color: #f0a9b7;
+            font-size: 12px;
+        }
+
+        .hint {
+            margin-top: 20px;
+            color: #a9979e;
+            font-size: 11px;
+            font-style: italic;
+        }
+
+        footer {
+            margin-top: 42px;
+            color: #9e858e;
+            font-size: 10px;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 480px) {
+            .login-container {
+                padding: 42px 23px;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -33,15 +169,11 @@
             A little surprise, made with lots of love.
         </p>
 
-        <div class="divider">
-            ✦
-        </div>
+        <div class="divider">✦</div>
 
         <form id="loginForm">
 
-            <label for="password">
-                Enter the secret password
-            </label>
+            <label for="password">Enter the secret password</label>
 
             <input
                 type="password"
@@ -51,21 +183,15 @@
                 required
             >
 
-            <button type="submit">
-                Unlock Your Surprise ♡
-            </button>
+            <button type="submit">Unlock Your Surprise ♡</button>
 
             <p id="message" class="message"></p>
 
         </form>
 
-        <p class="hint">
-            Hint: It's a four-letter feeling. ❤️
-        </p>
+        <p class="hint">Hint: It's a four-letter feeling. ❤️</p>
 
-        <footer>
-            Made with love, just for you.
-        </footer>
+        <footer>Made with love, just for you.</footer>
 
     </main>
 

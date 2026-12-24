@@ -1,5 +1,5 @@
 // Special password
-const SECRET_PASSWORD = "10th march";
+const SECRET_PASSWORD = "love";
 
 // Get login elements
 const loginForm = document.getElementById("loginForm");

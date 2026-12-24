@@ -1,59 +1,71 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>A Little Surprise For You ❤️</title>
+    <title>A Little Surprise ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/style.css">
-
-    <meta name="theme-color" content="#1b1019">
 </head>
 
 <body>
-
-    <div class="background-hearts" aria-hidden="true">
-        ♡
-    </div>
 
     <main class="login-container">
 
         <div class="heart">♡</div>
 
-        <p class="eyebrow">
-            A LITTLE SOMETHING FOR YOU
+        <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+
+        <h1>
+            Welcome to<br>
+            <em>your little world.</em>
+        </h1>
+
+        <p class="intro">
+            There's something special waiting for you here.
+            A little surprise, made with lots of love.
         </p>
 
-        <h1>Just for You.</h1>
-
-        <p class="subtitle">
-            Somewhere in this little corner of the internet,
-            there's a surprise waiting for you.
-        </p>
+        <div class="divider">
+            ✦
+        </div>
 
         <form id="loginForm">
+
+            <label for="password">
+                Enter the secret password
+            </label>
 
             <input
                 type="password"
                 id="password"
-                placeholder="Enter your secret password"
+                placeholder="Your password..."
                 autocomplete="off"
                 required
             >
 
-            <button type="submit" id="unlockButton">
-                Unlock Your Surprise ♥
+            <button type="submit">
+                Unlock Your Surprise ♡
             </button>
+
+            <p id="message" class="message"></p>
 
         </form>
 
-        <p id="message" role="status"></p>
+        <p class="hint">
+            Hint: It's a four-letter feeling. ❤️
+        </p>
 
-        <div class="footer">
+        <footer>
             Made with love, just for you.
-        </div>
+        </footer>
 
     </main>
 
@@ -61,3 +73,4 @@
 
 </body>
 </html>
+```
